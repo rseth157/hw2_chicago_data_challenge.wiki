@@ -43,7 +43,8 @@ Output:<br>
 You can see three outputs, 1: the data of HealthClinic, 2: data of LifeExpectancy, 3: Pearson coefficient
 
 Result for analysis:<br>
-The value of pearson correlation coefficient is negative for all 3 years, though the value is more near to 0 thus we can conclude either there is no relationship or as the number of clinic in the area increases the life expectancy decreases (which is weird).
+1 - The clinics are overly dispersed across the communities with variance mean ratio > 1
+2 - The value of pearson correlation coefficient is negative for all 3 years, though the value is more near to 0 thus we can conclude either there is no relationship or as the number of clinic in the area increases the life expectancy decreases (which is weird).
 
 There are 12 unit test cases for the above methods which runs in less than 30 ms.
 public void printTest()<br>
