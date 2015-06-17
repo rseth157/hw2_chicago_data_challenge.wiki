@@ -30,6 +30,7 @@ Public Health Statistics - Life Expectancy in Chicago by community<br>
 https://data.cityofchicago.org/Health-Human-Services/Public-Health-Statistics-Life-Expectancy-By-Commun/qjr3-bm53 <br>
 
 Problem Statement:<br>
+The pattern of clinic distribution: If the number of clinics are distributed evenly among the community<br>
 Does number of clinics in the area affects the Life expectancy.<br>
 
 Solution:<br>
@@ -57,4 +58,5 @@ public void readLifeCsvFileDataTest()<br>
 public void readLifeCsvFileClinicTest()<br>
 public void lifeDataToStringTest()<br>
 public void clinicDataToStringTest()<br>
+public void getVMRTest()<br>
 Test suit is also included
